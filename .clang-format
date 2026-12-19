@@ -1,0 +1,88 @@
+# ==============================================================================
+# Unreal Engine (UE5 / UE6) C++ .clang-format
+# Synced with .editorconfig (Tabs width 4, 120-column limit, Unreal braces/init)
+# ==============================================================================
+Language: Cpp
+BasedOnStyle: LLVM
+Standard: c++20
+
+# Semicolon-free Unreal macros that sit on their own line.
+# Do NOT add inline macros like UPARAM or *_API here.
+StatementMacros:
+  - UPROPERTY
+  - UFUNCTION
+  - UCLASS
+  - USTRUCT
+  - UENUM
+  - UINTERFACE
+  - UDELEGATE
+  - GENERATED_BODY
+  - GENERATED_UCLASS_BODY
+  - GENERATED_USTRUCT_BODY
+  - GENERATED_IINTERFACE_BODY
+  - SLATE_END_ARGS
+
+# Indentation & Line Length (Keep ColumnLimit synced with .editorconfig)
+UseTab: ForContinuationAndIndentation
+IndentWidth: 4
+TabWidth: 4
+ContinuationIndentWidth: 4
+ConstructorInitializerIndentWidth: 4
+ColumnLimit: 120
+
+# Alignment
+AccessModifierOffset: -4
+AlignAfterOpenBracket: DontAlign
+AlignConsecutiveDeclarations: false
+AlignEscapedNewlines: Left
+AlignOperands: DontAlign
+AlignTrailingComments: true
+PointerAlignment: Left
+
+# Braces & Blocks (Allman style per Unreal Coding Standard)
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterCaseLabel: true
+  AfterClass: true
+  AfterControlStatement: Always
+  AfterEnum: true
+  AfterExternBlock: true
+  AfterFunction: true
+  AfterNamespace: true
+  AfterObjCDeclaration: true
+  AfterStruct: true
+  AfterUnion: true
+  BeforeCatch: true
+  BeforeElse: true
+  BeforeLambdaBody: false
+  BeforeWhile: true
+  IndentBraces: false
+
+AllowShortBlocksOnASingleLine: Empty
+AllowShortEnumsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortLambdasOnASingleLine: All
+
+# Line Breaking & Spacing
+AlwaysBreakTemplateDeclarations: Yes
+BreakBeforeBinaryOperators: NonAssignment
+BreakBeforeTernaryOperators: true
+BreakConstructorInitializers: BeforeComma
+BreakInheritanceList: AfterColon
+BreakStringLiterals: false
+ConstructorInitializerAllOnOneLineOrOnePerLine: true
+Cpp11BracedListStyle: false
+EmptyLineBeforeAccessModifier: LogicalBlock
+SpaceBeforeCaseColon: false
+
+# Switch, Namespaces & Preprocessor
+IndentCaseBlocks: false
+IndentCaseLabels: true
+IndentPPDirectives: BeforeHash
+NamespaceIndentation: All
+
+# Unreal Safety (Preserve Blueprint tooltips & mandatory include order)
+ReflowComments: false
+SortIncludes: false
